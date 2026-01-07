@@ -106,7 +106,6 @@
   { verifier: principal }
   { authorized: bool, specialization: (string-ascii 100) }
 )
-
 ;; Escrow for transactions
 (define-map escrow-balances
   { buyer: principal, ip-id: uint }
