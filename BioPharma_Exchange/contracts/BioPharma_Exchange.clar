@@ -465,7 +465,6 @@
 )
 
 ;; Admin functions
-
 ;; Add authorized verifier
 (define-public (add-verifier (verifier principal) (specialization (string-ascii 100)))
   (begin
