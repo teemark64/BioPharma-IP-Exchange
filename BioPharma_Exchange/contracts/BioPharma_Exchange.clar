@@ -162,7 +162,6 @@
 )
 
 ;; Public functions
-
 ;; Register new IP asset
 (define-public (register-ip-asset 
   (title (string-ascii 256))
