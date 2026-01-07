@@ -497,7 +497,6 @@
     (ok true)
   )
 )
-
 ;; Suspend IP asset (admin only)
 (define-public (suspend-ip-asset (ip-id uint))
   (let
