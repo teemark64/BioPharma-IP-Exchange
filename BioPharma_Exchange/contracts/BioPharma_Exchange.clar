@@ -370,7 +370,6 @@
     (ok true)
   )
 )
-
 ;; Create license agreement
 (define-public (create-license
   (ip-id uint)
