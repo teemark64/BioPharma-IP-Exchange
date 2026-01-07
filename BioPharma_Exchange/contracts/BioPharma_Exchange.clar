@@ -232,7 +232,6 @@
     (ok true)
   )
 )
-
 ;; Verify IP asset (by authorized verifier)
 (define-public (verify-ip-asset 
   (ip-id uint)
