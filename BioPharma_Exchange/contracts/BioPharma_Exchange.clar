@@ -417,7 +417,6 @@
     (ok license-id)
   )
 )
-
 ;; Revoke license (only by licensor)
 (define-public (revoke-license (license-id uint))
   (let
